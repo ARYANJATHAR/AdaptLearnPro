@@ -1,6 +1,11 @@
 # 📚 AdaptLearnPro: Adaptive AI-Powered Quiz Platform
 
-🚀 **Live Demo:** [https://adapt-learn-pro.vercel.app/](https://adapt-learn-pro.vercel.app/)
+🚀 **Live Demo:** 
+
+
+https://github.com/user-attachments/assets/4492d9d3-21a8-4079-b42a-f82b4c9878f5
+
+
 
 AdaptLearnPro is an intelligent quiz application designed to enhance the learning experience by adapting to each user's performance. It dynamically adjusts question difficulty, ensuring that learners are consistently challenged at an appropriate level. The project is ideal for students, educators, and developers interested in adaptive learning and edtech.
 
